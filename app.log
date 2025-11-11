@@ -1,0 +1,9 @@
+2025-11-11 14:09:13,578 [INFO] App started successfully
+2025-11-11 14:25:03,085 [INFO] App started successfully
+2025-11-11 14:25:23,365 [INFO] App started successfully
+2025-11-11 14:31:23,896 [INFO] User created: alice@example.com
+2025-11-11 14:33:51,324 [INFO] User created: john@example.com
+2025-11-11 14:35:31,169 [INFO] User created: peter@example.com
+2025-11-11 14:43:27,199 [INFO] Healthcheck OK
+2025-11-11 14:44:02,240 [INFO] Healthcheck OK
+2025-11-11 14:47:08,780 [INFO] User created: james@example.com
